@@ -472,8 +472,7 @@ version_control:
          - $AUTOPROJ_SOURCE_DIR/patches/udt_cmakelists.patch
 
     - knowledge_reasoning/factpp:
-      type: git
-      url: https://bitbucket.org/dtsarkov/factplusplus.git
+      github: tweag/factplusplus
       commit: 4cb618b0f26e8f7cd6a9243b0fc982a306d003ce
       patches:
           - $AUTOPROJ_SOURCE_DIR/patches/factpp_makefile.patch
